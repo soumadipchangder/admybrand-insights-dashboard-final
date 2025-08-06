@@ -1,0 +1,58 @@
+{
+  "name": "admybrand-insights-dashboard",
+  "version": "2.0.0",
+  "description": "AI-Powered Analytics Dashboard for ADmyBRAND - Fully functional with all features",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint --fix",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "chart.js": "^4.4.0",
+    "chartjs-adapter-date-fns": "^3.0.0",
+    "date-fns": "^2.30.0",
+    "lucide-react": "^0.294.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^3.8.2",
+    "html2canvas": "^1.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.53.0",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5.2.2"
+  },
+  "keywords": [
+    "dashboard",
+    "analytics",
+    "react",
+    "nextjs",
+    "ai",
+    "marketing",
+    "portfolio"
+  ],
+  "author": {
+    "name": "Soumyadip Changder",
+    "email": "soumyadipchangder22@gmail.com",
+    "url": "https://github.com/soumadipchangder"
+  },
+  "copyright": "\u00a9 2024 Soumyadip Changder. All rights reserved.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
